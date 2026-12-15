@@ -21,15 +21,16 @@ Building modern, functional and user-focused web applications.
 
 ## 👩‍💻 About Me
 
-I'm a Junior Full Stack Developer and a graduate of **Digital Development – Web Full Stack** from OFPPT, Morocco.
+I'm a Junior Full Stack Developer and a graduate in **Digital Development – Web Full Stack** from OFPPT, Morocco.
 
-I am interested in building web applications, exploring modern technologies, and developing practical solutions to real-world problems.
+I enjoy developing web applications, learning new technologies and working on projects that solve practical problems. My training and internships have allowed me to explore both frontend and backend development, databases and software development methodologies.
 
-- 🎓 Specialized Technician Diploma in Digital Development – Web Full Stack (2026).
+- 🎓 Specialized Technician Diploma in Digital Development – Web Full Stack.
 - 💻 Interested in frontend and backend web development.
-- 🚀 Working on practical projects to strengthen my development skills.
-- 🌱 Continuously learning and improving my technical knowledge.
-- 🤝 Open to junior developer opportunities and collaboration.
+- 🧩 Familiar with software design, algorithms, UML and Agile methodology.
+- ☁️ Interested in Cloud Computing and modern technologies.
+- 🚀 Building personal projects to strengthen my practical skills.
+- 🤝 Open to junior developer opportunities and professional collaboration.
 
 📍 Casablanca, Morocco
 
@@ -37,78 +38,89 @@ I am interested in building web applications, exploring modern technologies, and
 
 ## 🛠️ Technical Skills
 
-**Frontend Development**
-<br/>
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" />
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" />
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
-<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
-<img src="https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white" />
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+### Frontend Development
 
-**Backend Development**
-<br/>
-<img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" />
-<img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" />
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+<p>
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
+<img src="https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white" />
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
+</p>
 
-**Databases & Tools**
-<br/>
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
-<img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" />
-<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" />
-<img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" />
-<img src="https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white" />
+### Backend Development
+
+<p>
+<img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" />
+<img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" />
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+</p>
+
+### Databases
+
+<p>
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
+<img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" />
+<img src="https://img.shields.io/badge/NoSQL-4A5568?style=for-the-badge" />
+<img src="https://img.shields.io/badge/HFSQL-59666C?style=for-the-badge" />
+</p>
+
+### Tools, Methods & Concepts
+
+<p>
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
+<img src="https://img.shields.io/badge/ODBC-607D8B?style=for-the-badge" />
+<img src="https://img.shields.io/badge/UML-6A5ACD?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Agile%20Methodology-2E8B57?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Algorithms-7952B3?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Cloud%20Computing-4285F4?style=for-the-badge" />
+</p>
 
 ---
 
-## 💼 Experience
+## 💼 Professional Experience
 
-### Frontend Development Intern — INTELCIA
+### Frontend Developer Intern — INTELCIA
 **April 2026**
 
-- Contributed to the modernization of the ProvisionHub / Hub Employé 360° interface.
+**Project: ProvisionHub / Hub Employé 360°**
+
+- Contributed to modernizing an employee dashboard interface.
 - Worked on migrating existing HTML, CSS and JavaScript interfaces to Angular and TypeScript.
 - Worked on dashboard components, sidebar and login interface.
-- Explored frontend integration with an authentication workflow.
+- Explored frontend integration with an authentication workflow involving Angular and Spring Boot.
 
 ### Web Development Intern — ISIUM DEVELOPPEMENT
 **September – October 2026**
 
-- Contributed to FINA’RCHIVES, a legacy banking archives modernization project.
+**Project: FINA’RCHIVES**
+
+- Contributed to the modernization of a legacy banking archives application.
 - Worked with Laravel, React and Inertia.js.
 - Worked with an existing HFSQL database through ODBC.
+- Explored database connectivity and integration with a modern web application.
 
 ---
 
 ## 🎓 Education
 
-**Technicien Spécialisé – Développement Digital**
-<br/>
-Option: Web Full Stack  
-OFPPT – ISTA Ben M'sik  
+### Specialized Technician Diploma
+**Digital Development – Web Full Stack**
+
+OFPPT – ISTA Ben M'sik, Casablanca  
 2024 – 2026
+
+- Final average: **16.33 / 20**
+- Class ranking: **10th**
 
 ---
 
-## 🚀 Featured Projects
+## 🚀 Projects
 
-### 1. ServiceDesk 360
-**IT Support & Ticket Management Platform**
-
-A web application designed to manage IT support requests and streamline communication between customers, agents and administrators.
-
-- Role-based access: Admin, Agent and Customer.
-- Ticket creation, assignment and tracking.
-- Comments, internal notes and attachments.
-- Categories, priorities and ticket history.
-- Search, filters, dashboards and reports.
-
-**Technologies:** Laravel, PHP, React, Inertia.js, MySQL, JavaScript, Tailwind CSS.
-
-🔗 [View Repository](https://github.com/jihanebh/servicedesk-360)
-
-### 2. FINA’RCHIVES
+### 🏦 FINA’RCHIVES
 **Legacy Banking Archives Modernization**
 
 A project focused on modernizing an existing banking archives management system.
@@ -119,7 +131,20 @@ A project focused on modernizing an existing banking archives management system.
 
 **Technologies:** Laravel, PHP, React, Inertia.js, HFSQL, ODBC.
 
-### 3. ProvisionHub – Hub Employé 360°
+### 🎫 ServiceDesk 360
+**IT Support & Ticket Management Platform**
+
+A web application concept for managing IT support requests and improving communication between customers, agents and administrators.
+
+- Role-based access: Admin, Agent and Customer.
+- Ticket creation, assignment and tracking.
+- Comments, internal notes and attachments.
+- Categories, priorities and ticket history.
+- Search, filters, dashboards and reports.
+
+**Technologies:** Laravel, PHP, React, Inertia.js, MySQL, JavaScript, Tailwind CSS.
+
+### 👥 ProvisionHub – Hub Employé 360°
 **Employee Dashboard Interface Modernization**
 
 Frontend development work during my internship at INTELCIA.
@@ -129,13 +154,31 @@ Frontend development work during my internship at INTELCIA.
 
 **Technologies:** Angular, TypeScript, HTML, CSS, JavaScript.
 
+### 📝 To-Do List
+**Task Management Application**
+
+A small web application for organizing daily tasks.
+
+- Add and manage tasks.
+- Track task completion.
+- Interactive user interface.
+
+**Technologies:** HTML, CSS, JavaScript.
+
+### 🧮 Calculator
+**Interactive Calculator**
+
+A web-based calculator designed to perform basic mathematical operations through an interactive interface.
+
+**Technologies:** HTML, CSS, JavaScript.
+
 ---
 
-## 📊 GitHub Overview
+## 📊 GitHub Statistics
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=jihanebh&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=jihanebh&show_icons=true&theme=tokyonight&hide_border=true" />
 
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jihanebh&layout=compact&theme=tokyonight&hide_border=true" />
 
@@ -145,7 +188,15 @@ Frontend development work during my internship at INTELCIA.
 
 ---
 
-## 📫 Contact Me
+## 🌍 Languages
+
+- Arabic
+- French
+- English
+
+---
+
+## 📫 Let's Connect
 
 <div align="center">
 
@@ -168,6 +219,6 @@ Frontend development work during my internship at INTELCIA.
 
 <br/>
 
-⭐ *Thank you for visiting my profile!*
+*Thank you for visiting my profile! ✨*
 
 </div>
