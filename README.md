@@ -5,6 +5,8 @@
 
 ### Junior Full Stack Developer | Web Development
 
+🌐 **Portfolio:** [View My Portfolio](https://papaya-conkies-d7df1c.netlify.app)
+
 Building modern, functional and user-focused web applications.
 
 <img src="https://readme-typing-svg.demolab.com?font=Playfair+Display&weight=500&size=20&pause=1000&color=CB8DEB&center=true&vCenter=true&width=600&lines=Junior+Full+Stack+Developer;Laravel+%7C+React+%7C+JavaScript;Always+Learning%2C+Always+Building" alt="Typing SVG" />
